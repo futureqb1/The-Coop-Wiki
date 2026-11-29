@@ -1,5 +1,7 @@
 const $=(s,r=document)=>r.querySelector(s);
-const pic=c=>`<div class="pic" style="position:relative"><img src="images/${c.id}.jpg" alt="${c.name}" style="position:absolute;inset:0" onerror="this.remove()"><span aria-hidden="true">${c.emoji}</span></div>`;
+const EXTS=["jpg","jpeg","png","webp","gif","avif","JPG","JPEG","PNG","WEBP"];
+function imgFail(img){const i=+img.dataset.i+1;if(i<EXTS.length){img.dataset.i=i;img.src=`images/${img.dataset.id}.${EXTS[i]}`}else img.remove()}
+const pic=c=>`<div class="pic" style="position:relative"><img src="images/${c.id}.${EXTS[0]}" data-id="${c.id}" data-i="0" alt="${c.name}" style="position:absolute;inset:0" onerror="imgFail(this)"><span aria-hidden="true">${c.emoji}</span></div>`;
 function reveal(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
  document.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el))}
 const grid=$("#grid");
