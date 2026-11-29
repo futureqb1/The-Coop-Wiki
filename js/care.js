@@ -1,0 +1,50 @@
+const CARE=[
+{id:"coop",emoji:"🏠",title:"The Coop",summary:"Size, roosts, nesting boxes, bedding and airflow.",
+intro:"A good coop is a safe bedroom: dry, ventilated, predator-proof and easy to clean.",
+sections:[
+{h:"How much space",t:"Plan 3 to 4 square feet per standard hen inside the coop and at least 10 square feet per bird in the run. Crowding causes pecking, stress and dirty bedding. Bantams can get by with about half that, and big breeds like Brahmas want more."},
+{h:"Roosts",t:"Chickens sleep perched, so give them bars to sleep on.",items:["8 to 12 inches of roost space per bird","Use 2x4 boards with the wide side up, so feet cover toes in winter","Place roosts higher than nesting boxes so hens don't sleep in them","Keep them 2 to 4 feet off the floor, with space beneath for droppings"]},
+{h:"Nesting boxes",t:"Provide one box per 3 to 4 hens, about 12 inches square, set low, dim and quiet. Hens will crowd into one favorite box anyway. Add clean straw or shavings, and a few fake eggs help new layers get the idea."},
+{h:"Ventilation vs. drafts",t:"Chickens produce a lot of moisture and ammonia, and damp air does more harm in winter than cold does. Put vents high above roost level so fresh air moves out without blowing on sleeping birds. A coop that smells sharp needs more airflow."},
+{h:"Bedding and cleaning",t:"Pine shavings, straw or hemp all work. Remove droppings from under roosts every few days, and do a full clean out a few times a year. The deep litter method, stirring in fresh bedding over months, builds a warm layer and makes great compost."}]},
+{id:"feed",emoji:"🌾",title:"Feed and Water",summary:"What to feed at each age, treats, grit and water.",
+intro:"Good feed is the biggest lever you have over health and egg quality.",
+sections:[
+{h:"By age",items:["0 to 8 weeks: chick starter, 18 to 20% protein","8 to 18 weeks: grower or flock raiser","18 weeks onward: layer feed, 16% protein with added calcium","Don't give layer feed to chicks, because extra calcium harms growing kidneys"]},
+{h:"Calcium and grit",t:"Offer oyster shell in a separate dish so each hen takes what she needs for strong shells. Chickens have no teeth, so they grind food with small stones in the gizzard. Birds that range outdoors find their own, but caged or snowbound flocks need a dish of grit."},
+{h:"Treats",t:"Keep treats below 10% of the daily diet or they'll skip balanced feed. Good picks include leafy greens, pumpkin, cooked eggs, mealworms and berries. Never feed raw or dried beans, avocado, chocolate, onions, moldy food or anything salty or very sugary."},
+{h:"Water",t:"A hen drinks roughly a pint a day and more in heat. Dirty water lowers laying fast, so rinse waterers daily. In freezing weather, swap in fresh water twice a day or use a heated base."},
+{h:"Feeders",t:"Hang feeders at back height to cut waste and keep feed dry. Spilled feed attracts mice and rats, so store sacks in a sealed metal bin."}]},
+{id:"health",emoji:"🩺",title:"Health",summary:"Daily checks, parasites, common problems and quarantine.",
+intro:"Chickens hide illness by instinct, so regular checks matter more than reacting to symptoms.",
+sections:[
+{h:"A quick weekly check",items:["Eyes bright and clear, with no foam or swelling","Comb red (or pink) and upright, not pale, purple or scabby","Clean nostrils and a dry vent","Smooth feet and legs without raised scales","A full crop in the evening and an empty one in the morning"]},
+{h:"Mites and lice",t:"Check around the vent and under the wings at night with a flashlight. Dust baths of dirt and sand help the flock handle parasites on their own. If you find them, treat all birds and clean the coop. Poultry-safe dusts and sprays work, but follow the label."},
+{h:"Worms",t:"Hens that range regularly can pick up internal worms. Watch for weight loss, pale combs and runny droppings. A fecal test from a vet tells you whether treatment is needed, which avoids unnecessary dosing."},
+{h:"Common issues",items:["Egg binding: a hen standing upright and straining. Warm water and quiet help, but call a vet if it persists","Bumblefoot: a swollen foot pad, usually from a cut or rough perch","Respiratory signs: sneezing and wheezing need isolation and advice","Broody hens that don't eat need to be gently lifted off the nest to feed"]},
+{h:"Quarantine",t:"Keep new birds apart for 30 days before joining the flock. That gives illnesses time to show and protects every other bird."}]},
+{id:"predators",emoji:"🦊",title:"Predator Safety",summary:"Fencing, locks, digging animals and hawks.",
+intro:"Every flock will meet a predator eventually, and prevention is far easier than recovery.",
+sections:[
+{h:"Know your threats",t:"Raccoons open simple latches, foxes and dogs dig, weasels squeeze through tiny gaps, and hawks and owls strike from above. Each needs its own defense, so cover them all."},
+{h:"Fencing",t:"Chicken wire keeps hens in, but it won't stop predators. Use half-inch hardware cloth over every window and vent. Bury it 12 inches deep or lay a 2 foot apron outward along the ground so diggers can't tunnel under."},
+{h:"Locks",t:"Use two-step latches such as carabiners or spring bolts. A raccoon's hands can undo a basic slide bolt. Close the coop at dusk every night, and open it after sunrise."},
+{h:"Overhead",t:"Cover the run with netting or wire to stop hawks. Plant shrubs or add shelters where birds can duck for cover. Roosters and guard animals help, but never rely on them alone."},
+{h:"Signs of trouble",t:"Scattered feathers, missing birds, holes along the fence and droppings near the coop all hint at what visited. Motion lights, game cameras and checking the perimeter often can catch problems early."}]},
+{id:"seasons",emoji:"🍂",title:"Seasons",summary:"Heat, cold, molting and keeping hens comfortable all year.",
+intro:"Chickens handle cold far better than heat, but each season asks for a little attention.",
+sections:[
+{h:"Summer",items:["Provide shade, a breeze and cool water","Add frozen treats like watermelon or ice in the waterer","Watch for panting and held-out wings, signs of heat stress","Skip big meals at midday and offer feed in the cool evening"]},
+{h:"Winter",t:"Most breeds are fine down to well below freezing if they're dry and out of the wind. Skip heat lamps, since they're a fire hazard and make the shock of going outside worse. Thick bedding, tight walls and good ventilation do more. Petroleum jelly on large combs prevents frostbite."},
+{h:"Molting",t:"In fall hens lose and regrow feathers over several weeks and usually pause laying. They look scruffy and may be cranky. Raise protein to about 20% and handle them gently, since new pin feathers are sore."},
+{h:"Light and laying",t:"Laying depends on daylight, and hens slow down in the short days of winter. Many keepers let them rest naturally, which is healthy. If you add light, do it in the morning, using a timer, for about 14 to 16 hours total."},
+{h:"Spring",t:"Spring is a good time for deep cleaning, checking fences, and starting chicks. Watch for muddy runs, which breed bacteria and foot problems."}]},
+{id:"start",emoji:"🐣",title:"Getting Started",summary:"Rules, flock size, chicks, brooders and what to buy first.",
+intro:"A little planning before the first chick arrives saves a lot of trouble.",
+sections:[
+{h:"Check the rules",t:"Many towns and homeowner associations limit flock size or ban roosters. Ask about coop setbacks from property lines, too. A quick call to your town office saves heartbreak later."},
+{h:"How many",t:"Chickens are social, so start with at least 3 and ideally 4 to 6. A hen lays around 4 to 6 eggs a week at her peak, so size your flock to your appetite and your space."},
+{h:"Chicks or pullets",t:"Chicks are cheap and bond with you, but need a warm brooder and extra work. Pullets (near-adult hens, 16 to 20 weeks) cost more and are close to laying. Buy from a hatchery or farm with healthy, vaccinated stock."},
+{h:"The brooder",items:["Start at 95°F at the heat source and lower by 5°F each week","Use a draft-free tub or box with a lid, plus pine shavings (never cedar)","Offer chick starter and clean water in shallow dishes","Watch their behavior: huddling means cold, scattering means hot"]},
+{h:"Shopping list",t:"Coop and run, feeder, waterer, feed, grit, oyster shell, bedding, a dust bath spot and a lockable door. Add a small first-aid kit with poultry-safe antiseptic, vet wrap and a thermometer."}]}
+];
